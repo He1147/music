@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>就业/创业 - MelodyTalk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1DB954',
+                        secondary: '#282828',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-2 text-primary">
+                <i class="fa-solid fa-music text-2xl"></i>
+                <span class="text-xl font-bold">MelodyTalk</span>
+            </a>
+            <a href="index.html" class="md:hidden text-primary">
+                <i class="fa-solid fa-arrow-left mr-2"></i>返回首页
+            </a>
+            <nav class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="font-medium text-gray-600 hover:text-primary">首页</a>
+                <a href="#" class="font-medium text-primary border-b-2 border-primary py-1">就业/创业</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <aside class="lg:col-span-1">
+                <div class="bg-white rounded-xl shadow-sm p-6 sticky top-24">
+                    <h2 class="text-lg font-bold mb-4 flex items-center space-x-2">
+                        <i class="fa-solid fa-list text-primary"></i>
+                        <span>论坛分类</span>
+                    </h2>
+                    <ul class="space-y-2 category-list">
+                        <li>
+                            <a href="music-theory.html" class="flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 transition-colors">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-drum"></i>
+                                    <span>音乐理论</span>
+                                </span>
+                                <span class="bg-gray-200 text-gray-700 text-xs px-2 py-1 rounded-full">89</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="folk-western.html" class="flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 transition-colors">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-violin"></i>
+                                    <span>民乐/西洋乐</span>
+                                </span>
+                                <span class="bg-gray-200 text-gray-700 text-xs px-2 py-1 rounded-full">56</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="vocal.html" class="flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 transition-colors">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-headphones"></i>
+                                    <span>声乐</span>
+                                </span>
+                                <span class="bg-gray-200 text-gray-700 text-xs px-2 py-1 rounded-full">78</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="career.html" class="flex items-center justify-between p-3 rounded-lg bg-primary/10 text-primary font-medium">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-microphone"></i>
+                                    <span>就业/创业</span>
+                                </span>
+                                <span class="bg-primary text-white text-xs px-2 py-1 rounded-full">95</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="teaching.html" class="flex items-center justify-between p-3 rounded-lg hover:bg-gray-100 transition-colors">
+                                <span class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-compact-disc"></i>
+                                    <span>教学实践</span>
+                                </span>
+                                <span class="bg-gray-200 text-gray-700 text-xs px-2 py-1 rounded-full">210</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </aside>
+
+            <div class="lg:col-span-3">
+                <h1 class="text-2xl font-bold mb-6 flex items-center space-x-2">
+                    <i class="fa-solid fa-microphone text-primary"></i>
+                    <span>就业/创业专区</span>
+                </h1>
+
+                <div class="space-y-6">
+                    <!-- 就业/创业帖子1 -->
+                    <article class="bg-white rounded-xl shadow-sm overflow-hidden p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://picsum.photos/48/48?random=50" alt="作者头像" class="w-12 h-12 rounded-full object-cover">
+                                <div>
+                                    <h3 class="font-medium">音乐创业人</h3>
+                                    <p class="text-xs text-gray-500">昨天 · 就业/创业</p>
+                                </div>
+                            </div>
+                            <button class="delete-post text-gray-400 hover:text-red-500 transition-colors"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 hover:text-primary">
+                            <a href="#">开音乐工作室必看：成本控制与客源拓展</a>
+                        </h3>
+                        <div class="mb-4 text-gray-600">
+                            想开音乐工作室但不知道从何下手？本文分享工作室选址、设备采购、成本控制、客源拓展等核心要点，附真实创业案例和收支表...
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">音乐创业</span>
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">工作室</span>
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">成本控制</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-500 space-x-6">
+                            <button class="flex items-center space-x-1 hover:text-primary">
+                                <i class="fa-solid fa-thumbs-up"></i>
+                                <span>78</span>
+                            </button>
+                            <button class="flex items-center space-x-1 hover:text-primary">
+                                <i class="fa-solid fa-comment"></i>
+                                <span>42</span>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 就业/创业帖子2 -->
+                    <article class="bg-white rounded-xl shadow-sm overflow-hidden p-6">
+                        <div class="flex items-start justify-between mb-4">
+                            <div class="flex items-center space-x-3">
+                                <img src="https://picsum.photos/48/48?random=51" alt="作者头像" class="w-12 h-12 rounded-full object-cover">
+                                <div>
+                                    <h3 class="font-medium">音乐教师招聘</h3>
+                                    <p class="text-xs text-gray-500">4天前 · 就业/创业</p>
+                                </div>
+                            </div>
+                            <button class="delete-post text-gray-400 hover:text-red-500 transition-colors"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2 hover:text-primary">
+                            <a href="#">2025音乐教师求职攻略：简历制作+面试技巧</a>
+                        </h3>
+                        <div class="mb-4 text-gray-600">
+                            音乐教师岗位竞争越来越激烈，如何让你的简历脱颖而出？本文分享简历制作要点、面试常见问题、试讲准备等干货，帮助你成功拿到offer...
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">音乐求职</span>
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">教师招聘</span>
+                            <span class="px-2 py-1 bg-gray-100 text-gray-700 text-xs rounded-full">面试技巧</span>
+                        </div>
+                        <div class="flex items-center text-sm text-gray-500 space-x-6">
+                            <button class="flex items-center space-x-1 hover:text-primary">
+                                <i class="fa-solid fa-thumbs-up"></i>
+                                <span>91</span>
+                            </button>
+                            <button class="flex items-center space-x-1 hover:text-primary">
+                                <i class="fa-solid fa-comment"></i>
+                                <span>38</span>
+                            </button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-sm p-6 mt-6">
+                    <h3 class="text-lg font-bold mb-4 flex items-center space-x-2"><i class="fa-solid fa-pen-to-square text-primary"></i><span>发布就业/创业帖子</span></h3>
+                    <form>
+                        <div class="mb-4">
+                            <input type="text" placeholder="输入帖子标题..." class="w-full p-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary text-lg">
+                        </div>
+                        <div class="mb-4">
+                            <textarea placeholder="分享你的求职经验、创业想法..." rows="5" class="w-full p-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary resize-none"></textarea>
+                        </div>
+                        <div class="flex justify-end">
+                            <button type="submit" class="px-6 py-2 rounded-lg bg-primary text-white hover:bg-primary/90 transition-colors">发布帖子</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-secondary text-white py-6 mt-12">
+        <div class="container mx-auto px-4 text-center text-sm text-gray-400">
+            <p>© 2025 MelodyTalk 音乐论坛 版权所有</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.delete-post').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (confirm('确定要删除这篇帖子吗？')) {
+                    this.closest('article').remove();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
